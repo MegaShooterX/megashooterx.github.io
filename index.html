@@ -8,6 +8,98 @@
 		<link rel="manifest" href="./manifest.webmanifest" />
 		<meta name="text-scale" content="scale" />
 		<script>
+			// Older engines the editor still runs on (the Android web view of 2021, the program for Windows 7 at Chrome 108)
+			// are given here the few newer methods the code and its libraries use; the syntax itself is lowered by the build
+			// (`build.target`, checked by `ferramentas/confere-motor.mjs`). Written for the oldest engine, run before anything.
+			(function () {
+				var add = function (owner, name, value) {
+					if (owner && !owner[name]) Object.defineProperty(owner, name, { configurable: true, writable: true, value: value });
+				};
+				var at = function (index) {
+					var i = Math.trunc(index) || 0;
+					if (i < 0) i += this.length;
+					return i < 0 || i >= this.length ? undefined : this[i];
+				};
+				var typed = Object.getPrototypeOf(Int8Array.prototype);
+				add(Array.prototype, 'at', at);
+				add(String.prototype, 'at', at);
+				add(typed, 'at', at);
+				add(Object, 'hasOwn', function (object, key) {
+					return Object.prototype.hasOwnProperty.call(object, key);
+				});
+				add(Array.prototype, 'findLast', function (test, self) {
+					for (var i = this.length - 1; i >= 0; i--) if (test.call(self, this[i], i, this)) return this[i];
+					return undefined;
+				});
+				add(Array.prototype, 'findLastIndex', function (test, self) {
+					for (var i = this.length - 1; i >= 0; i--) if (test.call(self, this[i], i, this)) return i;
+					return -1;
+				});
+				add(Array.prototype, 'toSorted', function (compare) {
+					return Array.prototype.slice.call(this).sort(compare);
+				});
+				add(Array.prototype, 'toReversed', function () {
+					return Array.prototype.slice.call(this).reverse();
+				});
+				add(Array.prototype, 'toSpliced', function () {
+					var copy = Array.prototype.slice.call(this);
+					Array.prototype.splice.apply(copy, arguments);
+					return copy;
+				});
+				if (window.crypto && crypto.getRandomValues)
+					add(crypto, 'randomUUID', function () {
+						return '10000000-1000-4000-8000-100000000000'.replace(/[018]/g, function (c) {
+							return (c ^ (crypto.getRandomValues(new Uint8Array(1))[0] & (15 >> (c / 4)))).toString(16);
+						});
+					});
+				// Only plain data is copied through this: records, lists, dates, maps, sets and typed arrays.
+				add(window, 'structuredClone', function (value) {
+					var seen = new Map();
+					var copy = function (from) {
+						if (from === null || typeof from !== 'object') {
+							if (typeof from === 'function' || typeof from === 'symbol') throw new TypeError('não copiável');
+							return from;
+						}
+						if (seen.has(from)) return seen.get(from);
+						var to;
+						if (from instanceof Date) to = new Date(from.getTime());
+						else if (ArrayBuffer.isView(from)) to = new from.constructor(from);
+						else if (from instanceof ArrayBuffer) to = from.slice(0);
+						else if (from instanceof Map) to = new Map();
+						else if (from instanceof Set) to = new Set();
+						else to = Array.isArray(from) ? new Array(from.length) : {};
+						seen.set(from, to);
+						if (from instanceof Map)
+							from.forEach(function (v, k) {
+								to.set(copy(k), copy(v));
+							});
+						else if (from instanceof Set)
+							from.forEach(function (v) {
+								to.add(copy(v));
+							});
+						else if (!(from instanceof Date) && !(from instanceof ArrayBuffer) && !ArrayBuffer.isView(from))
+							for (var key in from) if (Object.prototype.hasOwnProperty.call(from, key)) to[key] = copy(from[key]);
+						return to;
+					};
+					return copy(value);
+				});
+				// An engine too old for the editor itself is told so, in place of an opening that never ends.
+				try {
+					new Function('class A{static #a=0;#b=1;c(o){return o?.d??this.#b}}');
+				} catch (e) {
+					if (e instanceof SyntaxError) {
+						addEventListener('DOMContentLoaded', function () {
+							var said = document.getElementById('abrindo-texto');
+							if (said) said.textContent = /Android/.test(navigator.userAgent) ? 'Atualize o "Android System WebView" na Play Store e abra de novo.' : 'Atualize o navegador e abra de novo.';
+							var bar = document.querySelector('#abrindo .barra');
+							if (bar) bar.style.display = 'none';
+						});
+						window.praiamobMotorAntigo = true;
+					}
+				}
+			})();
+		</script>
+		<script>
 			// The opening never stays on its screen for good, and never says that anything went wrong: it puts it right
 			// by itself. A part of the editor's code that does not come while it opens (a page the browser kept from an
 			// earlier version, asking for a part no longer published; the network failing for a moment), or an opening
@@ -23,7 +115,7 @@
 				};
 				var asked = false;
 				var again = function () {
-					if (asked || !opening()) return;
+					if (asked || !opening() || window.praiamobMotorAntigo) return;
 					asked = true;
 					var said = { vezes: 0, em: 0 };
 					var kept = true;
@@ -61,36 +153,48 @@
 				setTimeout(again, 45000);
 			})();
 		</script>
-		<link href="./_app/immutable/entry/start.DFDE4S4B.js" rel="modulepreload">
+		<link href="./_app/immutable/entry/start.ChAJHXuX.js" rel="modulepreload">
 		<link href="./_app/immutable/entry/payload.DSmR2FwN.js" rel="modulepreload">
-		<link href="./_app/immutable/chunks/CRzLMJPS.js" rel="modulepreload">
-		<link href="./_app/immutable/chunks/CfwTkOSJ.js" rel="modulepreload">
-		<link href="./_app/immutable/chunks/L4zAr2tv.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/BbbETgeG.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/C83Jpu4h.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/qRqWV0WC.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/xihTtKlq.js" rel="modulepreload">
-		<link href="./_app/immutable/chunks/rf011Pc0.js" rel="modulepreload">
-		<link href="./_app/immutable/entry/app.BucnT4df.js" rel="modulepreload">
-		<link href="./_app/immutable/chunks/hEpxeBSw.js" rel="modulepreload">
-		<link href="./_app/immutable/chunks/CDdcPZys.js" rel="modulepreload">
-		<link href="./_app/immutable/chunks/DyPKlELZ.js" rel="modulepreload">
-		<link href="./_app/immutable/chunks/BHLVxImd.js" rel="modulepreload">
-		<link href="./_app/immutable/chunks/Cgog26GH.js" rel="modulepreload">
-		<link href="./_app/immutable/nodes/0.CouipOGy.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/BlEM5Gqy.js" rel="modulepreload">
+		<link href="./_app/immutable/entry/app.DxIF3K7_.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/BDBLVTY4.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/wzXXRVJD.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/BNpo8K94.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/DCMMBvRa.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/CLPQGcOl.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/D4nsckEK.js" rel="modulepreload">
+		<link href="./_app/immutable/nodes/0.YiTuq86C.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/DK3Fl9T5.js" rel="modulepreload">
-		<link href="./_app/immutable/chunks/uBhOrOMR.js" rel="modulepreload">
-		<link href="./_app/immutable/nodes/2.DzVVtfID.js" rel="modulepreload">
-		<link href="./_app/immutable/chunks/WB8Ey9AT.js" rel="modulepreload">
-		<link href="./_app/immutable/chunks/Badavffd.js" rel="modulepreload">
-		<link href="./_app/immutable/chunks/BpaNhQjT.js" rel="modulepreload">
-		<link href="./_app/immutable/chunks/Cm8q0D9t.js" rel="modulepreload">
-		<link href="./_app/immutable/chunks/CgBLkQ1G.js" rel="modulepreload">
-		<link href="./_app/immutable/chunks/TGG0M1vK.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/uLaXqmcQ.js" rel="modulepreload">
+		<link href="./_app/immutable/nodes/2.hRszie2c.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/CwqJzIzn.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/DVbnBcQL.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/4mQ7E_bZ.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/Dwj4kYui.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/BJHFDB4X.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/Bpa9YnQc.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/C6QD_2ZZ.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/55p-Ma6J.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/BsdyoNOT.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/C-cRqPDl.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/tstKG2Np.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/C15xlemg.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/CtIx4Btf.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/CwEafPLU.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/ChyApnBz.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/Dz_uY_7G.js" rel="modulepreload">
 		
-		<link href="./_app/immutable/assets/0.DCx_uXDN.css" rel="stylesheet">
-		<link href="./_app/immutable/assets/projectLights.pSq_43bI.css" rel="stylesheet">
-		<link href="./_app/immutable/assets/renderQueue.DWSFQq-n.css" rel="stylesheet">
-		<link href="./_app/immutable/assets/2.CZ4RXi8c.css" rel="stylesheet">
+		<link href="./_app/immutable/assets/0.C8ZdgpH9.css" rel="stylesheet">
+		<link href="./_app/immutable/assets/Icon.pSq_43bI.css" rel="stylesheet">
+		<link href="./_app/immutable/assets/PrintPages.D7HMIjiQ.css" rel="stylesheet">
 		<link href="./_app/immutable/assets/PanoramaViewer.D5B3CV5s.css" rel="stylesheet">
-		<link href="./_app/immutable/assets/RenderStudio.DLIaKQin.css" rel="stylesheet">
+		<link href="./_app/immutable/assets/RenderStudio.CPeW41hw.css" rel="stylesheet">
+		<link href="./_app/immutable/assets/TouchKeypad.DVJZy9Ec.css" rel="stylesheet">
+		<link href="./_app/immutable/assets/Editor.ySoZM4cM.css" rel="stylesheet">
 		<style>
 			/* What the editor opens behind, drawn before anything of it has loaded (see `lib/opening.ts`). */
 			#abrindo {
@@ -162,16 +266,16 @@
 		<div style="display: contents">
 			<script>
 				{
-					__sveltekit_1yd7dow = {
+					__sveltekit_601qt3 = {
 						base: new URL(".", location).pathname.slice(0, -1),
-						version: "1795386838809"
+						version: "1797288114927"
 					};
 
 					const element = document.currentScript.parentElement;
 
-					import("./_app/immutable/entry/start.DFDE4S4B.js").then(async (kit) => {
-						kit.init(__sveltekit_1yd7dow);
-						const app = await import("./_app/immutable/entry/app.BucnT4df.js");
+					import("./_app/immutable/entry/start.ChAJHXuX.js").then(async (kit) => {
+						kit.init(__sveltekit_601qt3);
+						const app = await import("./_app/immutable/entry/app.DxIF3K7_.js");
 						kit.start(app, element);
 					});
 				}

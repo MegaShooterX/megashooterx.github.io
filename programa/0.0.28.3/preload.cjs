@@ -33,8 +33,10 @@ contextBridge.exposeInMainWorld('desktop', {
 	onUpdate: (changed) => {
 		ipcRenderer.on('desktop:update', (_event, update) => changed(update));
 	},
-	/** Puts the window down ('minimize'), makes it fill the screen or go back ('maximize'), or closes it ('close'). */
+	/** Puts the window down ('minimize'), makes it fill the screen or go back ('maximize'), closes it ('close') or brings it to the front ('front'). */
 	windowDo: (what) => ipcRenderer.send('desktop:window', what),
+	/** The big screens of the editor open in windows of their own (see `openToolWindow`). */
+	toolWindows: true,
 	/** How the window is now: `{ maximized, build }`, the build as the day and hour it was made. */
 	windowState: () => ipcRenderer.invoke('desktop:window-state'),
 	/** Calls back each time the window fills the screen or stops filling it. */

@@ -1,0 +1,1 @@
+import{D as e,R as t,bt as n,ot as r,yt as i,z as a}from"../chunks/qRqWV0WC.js";import"../chunks/xihTtKlq.js";import{t as o}from"../chunks/CwqJzIzn.js";import{n as s}from"../chunks/C15xlemg.js";import{t as c}from"../chunks/Dz_uY_7G.js";function l(l,u){n(u,!0),c();var d=a(),f=r(d);e(f,()=>s.active,e=>{o(e,{get session(){return s.active}})}),t(l,d),i()}export{l as component};

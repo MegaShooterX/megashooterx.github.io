@@ -738,6 +738,50 @@ function openRenderWindow(address) {
 	return render;
 }
 
+/**
+ * A big screen of the editor in a window of its own (peças, vistas, pedra, proposta, contrato, impressão): the same
+ * editor at `/janela`, its own process, its own place on the taskbar and the bar the page draws. It may open others.
+ */
+function openToolWindow(address) {
+	const area = require('electron').screen.getPrimaryDisplay().workAreaSize;
+	const tool = new BrowserWindow({
+		width: Math.min(1440, area.width - 40),
+		height: Math.min(900, area.height - 40),
+		minWidth: 820,
+		minHeight: 520,
+		show: false,
+		backgroundColor: '#16191e',
+		title: NAME,
+		icon: app.isPackaged ? undefined : ICON,
+		frame: false,
+		webPreferences: { preload: path.join(__dirname, 'preload.cjs'), contextIsolation: true, nodeIntegration: false, ...(offScreen && { offscreen: true }) }
+	});
+	nameOnTaskbar(tool);
+	tool.once('ready-to-show', () => {
+		if (unseen) return;
+		// The stone is a whole screen of work: its window takes the screen.
+		if (/[?&]tela=pedra\b/.test(address)) tool.maximize();
+		tool.show();
+	});
+	const state = () => tool.webContents.send('desktop:window-state', windowState(tool));
+	tool.on('maximize', state);
+	tool.on('unmaximize', state);
+	tool.webContents.setWindowOpenHandler(({ url }) => {
+		if (url === 'about:blank') return printed();
+		if (/^https?:/.test(url)) openOutside(url);
+		else if (url.startsWith(`${HOME}janela`)) openToolWindow(url);
+		else if (url.startsWith(`${HOME}render`)) openRenderWindow(url);
+		return { action: 'deny' };
+	});
+	guardPrinted(tool);
+	keepOnEditor(tool.webContents);
+	tool.webContents.on('before-input-event', (_event, input) => {
+		if (devTools(input)) tool.webContents.toggleDevTools();
+	});
+	void tool.loadURL(address);
+	return tool;
+}
+
 /** When this program was started, to tell whether its own code was changed since. */
 const STARTED = Date.now();
 
@@ -2463,6 +2507,7 @@ function openWindow(updating = null, firstPage = updatingPage) {
 		if (url === 'about:blank') return printed();
 		// The site's sign-in for the program goes with a word of its own, by which the account it hands back is known.
 		if (/^https?:/.test(url)) openOutside(askSignIn(url));
+		else if (url.startsWith(`${HOME}janela`)) openToolWindow(url);
 		else if (url.startsWith(`${HOME}render`)) openRenderWindow(url);
 		return { action: 'deny' };
 	});
@@ -2637,6 +2682,10 @@ if (!app.requestSingleInstanceLock()) {
 		if (what === 'minimize') target.minimize();
 		else if (what === 'maximize') target.isMaximized() ? target.unmaximize() : target.maximize();
 		else if (what === 'close') target.close();
+		else if (what === 'front') {
+			if (target.isMinimized()) target.restore();
+			if (!unseen) target.focus();
+		}
 	});
 	ipcMain.handle('desktop:window-state', (event) => windowState(BrowserWindow.fromWebContents(event.sender) ?? window));
 	ipcMain.handle('desktop:update-state', () => update);
