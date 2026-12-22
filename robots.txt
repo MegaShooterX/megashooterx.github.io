@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /view/
+Disallow: /ver/
+
+Sitemap: https://megashooterx.github.io/sitemap.xml

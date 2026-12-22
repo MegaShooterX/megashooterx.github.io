@@ -1,0 +1,1 @@
+export{n as STLLoader}from"./JJOkdx0U.js";

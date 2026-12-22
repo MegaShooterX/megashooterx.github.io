@@ -1,0 +1,73 @@
+# PraiaMob
+
+> Projete cozinhas, closets e banheiros em 3D e receba lista de peças, plano de corte e orçamento. Grátis para Windows e Android. Abre arquivos do Promob. PraiaMob is an app for Windows (Microsoft Store) and Android (Google Play); there is no browser version. A separate free app, PraiaMob Cut, makes cutting plans on the phone.
+
+## Product
+- [PraiaMob](https://megashooterx.github.io/pt/): Desenhe o ambiente, arraste os móveis e receba a lista de peças, o plano de corte e o orçamento prontos para a marcenaria. Sem cadastro, sem anúncios e sem período de teste.
+- [Tudo o que o PraiaMob faz](https://megashooterx.github.io/pt/recursos/): Conheça os recursos do PraiaMob: projeto 3D, biblioteca de móveis, plano de corte, furação, desenhos técnicos, tampos de pedra, orçamento e render. Grátis.
+- [Baixar o PraiaMob](https://megashooterx.github.io/pt/baixar/): Baixe o PraiaMob grátis pela Microsoft Store (Windows 10 e 11) ou pelo Google Play (Android). Sem cadastro, sem anúncios e sem período de teste.
+- [Uma alternativa grátis ao Promob para móveis planejados](https://megashooterx.github.io/pt/alternativa-ao-promob/): Procurando uma alternativa grátis ao Promob, SketchUp ou 2020 Design? O PraiaMob projeta em 3D, faz plano de corte e orçamento e abre arquivos do Promob.
+
+## Features
+- [Projeto 3D](https://megashooterx.github.io/pt/projeto-3d/): Desenhe o ambiente pelas medidas e coloque móveis de cozinha, closet e banheiro em 3D. Software de móveis planejados grátis para Windows e Android.
+- [Cozinhas planejadas](https://megashooterx.github.io/pt/projeto-de-cozinha-planejada/): Projete cozinhas planejadas em 3D com balcões, aéreos, torres, cantos, eletrodomésticos e tampo de pedra. Programa grátis para Windows e Android.
+- [Guarda-roupas e closets](https://megashooterx.github.io/pt/projeto-de-guarda-roupa-e-closet/): Projete guarda-roupas e closets planejados em 3D, com portas de abrir ou de correr, gavetas, prateleiras e cabideiros. Grátis para Windows e Android.
+- [Biblioteca e acabamentos](https://megashooterx.github.io/pt/biblioteca-de-moveis/): Biblioteca de móveis, eletrodomésticos e decoração em 3D, com 687 padrões de chapa de 9 fabricantes brasileiros e 99 texturas. Tudo grátis no PraiaMob.
+- [Lista de peças e plano de corte](https://megashooterx.github.io/pt/plano-de-corte/): Receba cada peça, fita e ferragem contadas e um plano de corte que economiza chapa. Software grátis de plano de corte para marcenaria e móveis de MDF.
+- [Ferragens, furação e produção](https://megashooterx.github.io/pt/ferragens-furacao-e-producao/): Ferragens desenhadas como as do mercado, furação de cada peça, DXF para CNC, etiquetas e folhas de produção. Software grátis para marcenaria.
+- [Desenhos técnicos](https://megashooterx.github.io/pt/desenhos-tecnicos/): Gere desenhos técnicos de cada parede com cotas, cortes, fichas de módulo e pranchas A4 de apresentação, em PDF ou DXF. Grátis no PraiaMob.
+- [Tampos de pedra](https://megashooterx.github.io/pt/tampos-de-pedra/): Desenhe tampos de pedra a partir dos móveis, com recorte da cuba, frontão e aproveitamento das chapas. Software de marmoraria grátis.
+- [Orçamentos e propostas](https://megashooterx.github.io/pt/orcamentos-e-propostas/): Calcule o preço dos móveis planejados com materiais, mão de obra e margem, e imprima proposta e contrato com a sua logo. Orçamento grátis para marcenaria.
+- [Imagem realista](https://megashooterx.github.io/pt/render-realista/): Gere imagens realistas do projeto de móveis planejados, com luz, sombras e materiais reais, sem sair do programa. Render grátis no PraiaMob.
+- [No celular e no tablet](https://megashooterx.github.io/pt/no-celular-e-tablet/): Projete móveis planejados no celular ou no tablet Android, com interface para o toque, e continue o mesmo projeto no computador. App grátis.
+- [Arquivos do Promob](https://megashooterx.github.io/pt/arquivos-promob/): Abra e salve projetos do Promob em um programa grátis, continue o trabalho em 3D e receba a lista de peças e o plano de corte.
+
+## PraiaMob Cut
+- [PraiaMob Cut: o plano de corte no celular](https://megashooterx.github.io/pt/praiamob-cut/): App grátis de plano de corte para Android e Windows. Digite, cole ou importe a lista de peças e receba as chapas com fita de borda, etiquetas e PDF.
+
+## Guides
+- [Wiki do PraiaMob](https://megashooterx.github.io/pt/wiki/): Aprenda a usar o PraiaMob: primeiro projeto, móveis, acabamentos, plano de corte, desenhos, orçamento, render, arquivos do Promob e o app PraiaMob Cut.
+- [Como instalar o PraiaMob](https://megashooterx.github.io/pt/wiki/instalar-o-praiamob/): Instale o PraiaMob grátis pela Microsoft Store, no Windows 10 e 11, ou pelo Google Play, no Android. Veja os requisitos e o que acontece na primeira vez.
+- [Seu primeiro projeto em 10 minutos](https://megashooterx.github.io/pt/wiki/primeiro-projeto/): Passo a passo do primeiro projeto no PraiaMob: gere o ambiente pelas medidas, arraste os móveis, ajuste as medidas e veja a lista de peças e o plano de corte.
+- [Conhecendo a tela do editor](https://megashooterx.github.io/pt/wiki/conhecer-a-tela/): Entenda a tela do PraiaMob: menus, barra de ferramentas, biblioteca de móveis, faixa de acabamentos, painel de propriedades e as vistas 3D e planta.
+- [Salvar e abrir projetos](https://megashooterx.github.io/pt/wiki/salvar-e-abrir-projetos/): Como salvar, abrir e trabalhar com vários projetos no PraiaMob, e como voltar a uma versão anterior do arquivo.
+- [Conta e sincronização](https://megashooterx.github.io/pt/wiki/conta-e-sincronizacao/): Entre com a conta Google ou com e-mail e senha para ter os mesmos projetos do PraiaMob no computador, no celular e no tablet. É opcional.
+- [Desenhar paredes e ambientes](https://megashooterx.github.io/pt/wiki/desenhar-paredes/): Crie o ambiente no PraiaMob pelo gerador por formato e medidas, ou parede por parede, com comprimento e ângulo digitados. Ajuste altura e espessura.
+- [Portas, janelas e pontos de instalação](https://megashooterx.github.io/pt/wiki/portas-janelas-e-pontos/): Coloque portas, janelas, nichos, tomadas, interruptores e pontos de água, esgoto e gás nas paredes do projeto, na posição e na altura certas.
+- [Gerar o ambiente pela planta baixa](https://megashooterx.github.io/pt/wiki/ambiente-pela-planta/): Solte a imagem ou o PDF de uma planta baixa no PraiaMob, informe uma medida e o programa cria as paredes do ambiente para você.
+- [Pisos, pintura e revestimentos](https://megashooterx.github.io/pt/wiki/pisos-e-pintura/): Aplique piso, pintura, azulejo e revestimentos em paredes e pisos do projeto no PraiaMob, por face, por faixa ou no ambiente todo.
+- [Ambientes e pavimentos](https://megashooterx.github.io/pt/wiki/ambientes-e-pavimentos/): Projete a casa inteira em um arquivo só no PraiaMob: um ambiente para cada cômodo e um pavimento para cada andar, com peças e orçamento por ambiente.
+- [Colocar móveis da biblioteca](https://megashooterx.github.io/pt/wiki/colocar-moveis/): Arraste móveis da biblioteca do PraiaMob até a parede, monte uma fileira com duplo clique e use o ímã para encostar em paredes e vizinhos.
+- [Mudar as medidas dos móveis](https://megashooterx.github.io/pt/wiki/medidas-dos-moveis/): Mude largura, altura e profundidade de qualquer móvel no PraiaMob: clique na medida e digite a nova, ou puxe pelas setas. As peças e o preço acompanham.
+- [Portas, gavetas e prateleiras](https://megashooterx.github.io/pt/wiki/portas-gavetas-e-prateleiras/): Monte a frente do móvel no PraiaMob com portas, gavetas, basculantes e nichos, defina as prateleiras e confira tudo abrindo as portas na tela.
+- [Acabamentos e fita de borda](https://megashooterx.github.io/pt/wiki/acabamentos-e-fitas/): Aplique padrões reais de MDF de 9 fabricantes, escolha a fita de borda e copie acabamentos entre móveis no PraiaMob.
+- [Puxadores e ferragens](https://megashooterx.github.io/pt/wiki/puxadores-e-ferragens/): Escolha puxador em barra, botão, perfil, cava ou gola, e veja dobradiças, corrediças e pistões desenhados e contados na lista do PraiaMob.
+- [Armários de canto e fechamentos](https://megashooterx.github.io/pt/wiki/armarios-de-canto-e-fechamentos/): Resolva os cantos e as sobras do projeto no PraiaMob: canto em L, canto oblíquo, réguas de fechamento, rodapé, rodateto e tamponamento.
+- [Criar um módulo próprio](https://megashooterx.github.io/pt/wiki/criar-modulo-proprio/): Monte guarda-roupas, torres e módulos sob medida no construtor do PraiaMob e salve na biblioteca para reutilizar em outros projetos.
+- [Os padrões da sua marcenaria](https://megashooterx.github.io/pt/wiki/padroes-da-marcenaria/): Configure no gerenciador de construção do PraiaMob como a sua marcenaria fabrica: espessura das chapas, fundo, rodapé, puxadores e folgas, por ambiente.
+- [Desenhar o tampo de pedra](https://megashooterx.github.io/pt/wiki/tampo-de-pedra/): Gere o tampo de pedra sobre os móveis no PraiaMob, com recorte de cuba e cooktop, frontão, saia e emendas, e ajuste qualquer canto à mão.
+- [Chapas de pedra e produção](https://megashooterx.github.io/pt/wiki/chapas-de-pedra-e-producao/): Encaixe as peças de pedra nas chapas, veja o aproveitamento e a sobra, e gere orçamento, ordem de produção, folhas de peça e DXF no PraiaMob.
+- [Lista de peças](https://megashooterx.github.io/pt/wiki/lista-de-pecas/): Veja e exporte a lista de peças do projeto no PraiaMob: cada peça com medida, chapa e fita de borda, por móvel ou por chapa, além das ferragens.
+- [Gerar o plano de corte](https://megashooterx.github.io/pt/wiki/gerar-plano-de-corte/): Gere o plano de corte do projeto no PraiaMob: defina a chapa, a serra e o refilo, escolha seccionadora ou corte livre e aproveite as sobras.
+- [Etiquetas, furação e CNC](https://megashooterx.github.io/pt/wiki/etiquetas-furacao-e-cnc/): Imprima etiquetas das peças, folhas de furação e exporte o DXF para CNC a partir do projeto no PraiaMob.
+- [Desenho técnico com cotas](https://megashooterx.github.io/pt/wiki/desenho-tecnico-com-cotas/): Gere as vistas cotadas de cada parede, a planta, os cortes e as fichas de módulo no PraiaMob, e imprima ou salve em PDF e DXF.
+- [Pranchas de apresentação](https://megashooterx.github.io/pt/wiki/pranchas-de-apresentacao/): Monte pranchas A4 no PraiaMob com vistas 3D, desenhos cotados, textos, imagens e a sua logo, em estilos como linhas ocultas, lápis e aquarela.
+- [Gerar a imagem realista](https://megashooterx.github.io/pt/wiki/imagem-realista/): Gere imagens realistas do projeto no PraiaMob: escolha a qualidade e a resolução, ajuste a luz, decore o ambiente e guarde na galeria.
+- [Enviar o projeto por link](https://megashooterx.github.io/pt/wiki/link-do-cliente/): Crie no PraiaMob um link só de ver, com o 3D, as imagens e a proposta, para o cliente abrir no celular sem instalar nada.
+- [Fazer o orçamento](https://megashooterx.github.io/pt/wiki/fazer-orcamento/): Monte o orçamento de móveis planejados no PraiaMob: preços de chapas, fitas e ferragens, mão de obra, margem e preço de venda, calculados do projeto.
+- [Proposta e contrato](https://megashooterx.github.io/pt/wiki/proposta-e-contrato/): Imprima a proposta comercial e o contrato de móveis planejados no PraiaMob, com a logo da sua marcenaria, imagens do projeto e condições de pagamento.
+- [Abrir um projeto do Promob](https://megashooterx.github.io/pt/wiki/abrir-projeto-do-promob/): Abra arquivos .promob no PraiaMob, grátis: os ambientes, os móveis, as medidas e os acabamentos vêm juntos, com lista de peças e plano de corte.
+- [Importar e exportar](https://megashooterx.github.io/pt/wiki/importar-e-exportar/): Veja os formatos que o PraiaMob importa e exporta: Promob, SketchUp, GLB, OBJ, FBX, DXF, PDF, imagens e planilhas de peças.
+- [PraiaMob no celular e no tablet](https://megashooterx.github.io/pt/wiki/praiamob-no-celular/): Aprenda a usar o PraiaMob no celular e no tablet Android: gavetas laterais, toque para colocar móveis, medidas pelo teclado numérico e sincronização.
+- [PraiaMob Cut: primeiros passos](https://megashooterx.github.io/pt/wiki/praiamob-cut-primeiros-passos/): Passo a passo do PraiaMob Cut: digite, cole ou importe a lista de peças no celular e gere o plano de corte com fita de borda e ordem da serra.
+- [PraiaMob Cut na oficina](https://megashooterx.github.io/pt/wiki/praiamob-cut-na-oficina/): Use o PraiaMob Cut na oficina: compartilhe o plano por um código de 6 letras, siga a ordem da serra, marque as peças cortadas e imprima etiquetas.
+- [Atalhos de teclado e mouse](https://megashooterx.github.io/pt/wiki/atalhos-de-teclado/): Tabela com os principais atalhos de teclado e os gestos do mouse do PraiaMob, e como trocar qualquer tecla.
+- [Unidades, idioma e preferências](https://megashooterx.github.io/pt/wiki/unidades-e-preferencias/): Troque a unidade de medida entre milímetros, centímetros, metros e polegadas, o idioma, o modo escuro e outras preferências do PraiaMob.
+- [Requisitos e uso sem internet](https://megashooterx.github.io/pt/wiki/requisitos-e-uso-sem-internet/): Veja os requisitos do PraiaMob no Windows e no Android, o que funciona sem internet e como deixar o 3D mais leve em computadores simples.
+- [Perguntas frequentes](https://megashooterx.github.io/pt/wiki/perguntas-frequentes/): Respostas às dúvidas mais comuns sobre o PraiaMob: preço, Promob, plano de corte, conta, internet, celular, idiomas e atualizações.
+
+## Apps
+- [PraiaMob on the Microsoft Store](https://apps.microsoft.com/detail/9N1X24HSFJ49)
+- [PraiaMob on Google Play](https://play.google.com/store/apps/details?id=br.com.praiamar.praiamob)
+- [PraiaMob Cut on the Microsoft Store](https://apps.microsoft.com/detail/9PN4SG1BD216)
+- [PraiaMob Cut on Google Play](https://play.google.com/store/apps/details?id=br.com.praiamar.corte)

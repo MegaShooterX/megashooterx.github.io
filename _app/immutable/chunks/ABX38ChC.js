@@ -1,0 +1,1 @@
+export{o as ColladaLoader}from"./JJOkdx0U.js";
