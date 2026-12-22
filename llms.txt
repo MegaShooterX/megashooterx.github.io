@@ -25,6 +25,13 @@
 ## PraiaMob Cut
 - [PraiaMob Cut: o plano de corte no celular](https://megashooterx.github.io/pt/praiamob-cut/): App grátis de plano de corte para Android e Windows. Digite, cole ou importe a lista de peças e receba as chapas com fita de borda, etiquetas e PDF.
 
+## Free tools
+- [Calculadora de chapas de MDF](https://megashooterx.github.io/pt/calculadora-de-chapas-mdf/): Digite as medidas das peças e descubra quantas chapas de MDF comprar, com a serra, o refilo e o veio na conta. Grátis e sem cadastro.
+- [Calculadora de fita de borda](https://megashooterx.github.io/pt/calculadora-de-fita-de-borda/): Calcule quantos metros de fita de borda comprar para os seus móveis de MDF. Marque os lados de cada peça e veja os metros e os rolos. Grátis.
+
+## Press
+- [Imprensa e parceiros](https://megashooterx.github.io/pt/imprensa/): Logo, telas, vídeo e textos prontos do PraiaMob para canais, lojas, cursos e jornalistas. Baixe o material e fale com a gente.
+
 ## Guides
 - [Wiki do PraiaMob](https://megashooterx.github.io/pt/wiki/): Aprenda a usar o PraiaMob: primeiro projeto, móveis, acabamentos, plano de corte, desenhos, orçamento, render, arquivos do Promob e o app PraiaMob Cut.
 - [Como instalar o PraiaMob](https://megashooterx.github.io/pt/wiki/instalar-o-praiamob/): Instale o PraiaMob grátis pela Microsoft Store, no Windows 10 e 11, ou pelo Google Play, no Android. Veja os requisitos e o que acontece na primeira vez.
