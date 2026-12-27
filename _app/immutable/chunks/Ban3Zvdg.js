@@ -1,1 +1,0 @@
-export{r as OBJLoader}from"./JJOkdx0U.js";

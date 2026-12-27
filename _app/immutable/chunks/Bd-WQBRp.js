@@ -1,0 +1,1 @@
+export{a as FBXLoader}from"./uD-hMigU.js";
